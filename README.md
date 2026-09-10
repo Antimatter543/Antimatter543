@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7C6FF0&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Anti+%F0%9F%91%8B;Building+tools+that+increase+human+agency;" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7C6FF0&center=true&vCenter=true&width=560&lines=Building+tools+that+increase+human+agency;" alt="Typing SVG" />
 
 </div>
 
@@ -10,7 +10,7 @@
 
 - **[Nudge](https://github.com/astraedus/nudge)** - Privacy-first ADHD Android app blocker. Delay-to-open friction, reel/click counters. I personally use it. No data collection because I have morals.
 - **[Karpathy NN Lectures](https://github.com/Antimatter543/karpathy-NN-lectures)** - My full runthrough (with notes) of Karpathy's lectures: neural nets from scratch -> simple autoregressive language models -> GPT. Learning the fundamentals by rebuilding them.
-- **[SoulSync — Mood Tracker](https://github.com/Antimatter543/mood-tracker)** - Offline, private mood tracker for Android. 10-point mood scale, activity-correlation stats (walking + nature => increased mood), and plain-language insights. No account, no ads, no analytics.
+- **[SoulSync Mood Tracker](https://github.com/Antimatter543/mood-tracker)** - Offline, private mood tracker for Android. 10-point mood scale, activity-correlation stats (walking + nature => increased mood), and plain-language insights. No account, no ads, no analytics.
 
 ---
 
@@ -38,7 +38,7 @@
 
 ---
 
-Want to talk about something? Contact spiralknightsowner@gmail.com
+Want to talk about something? Contact hello@raeduslabs.com
 <!---
 - 📫 How to reach me - Email @ spiralknightsowner@gmail.com
 - 🌱 I’m currently learning computer science, communication, and data visualisation. But my heart lies in RL and furthering the boundaries of AI.
