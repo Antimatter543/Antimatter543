@@ -7,11 +7,10 @@
 
 ### 🚀 Featured Projects
 
-- **[Hytale RL](https://fowdar.dev/hytale-rl/)** - Self-play duelling agents (PPO + LSTM) trained inside the real Hytale game server on one desktop. Methods, results, and the ways the agents gamed their rewards.
-- **[oddball-worlds](https://antimatter543.github.io/oddball-worlds/)** - Citizen-science searches of public astronomy data, starting with what public archives already say about Gaia's "uncertain" black holes. Nothing claimed as a discovery.
 - **[Nudge](https://github.com/astraedus/nudge)** - Privacy-first ADHD Android app blocker. Delay-to-open friction, reel/click counters. I personally use it. No data collection because I have morals.
+- **[Hytale RL](https://fowdar.dev/hytale-rl/)** - Self-play duelling agents (PPO + LSTM) trained inside the real Hytale game server on one desktop.
+- **[oddball-worlds](https://antimatter543.github.io/oddball-worlds/)** - Citizen-science searches of public astronomy data.
 - **[Karpathy NN Lectures](https://github.com/Antimatter543/karpathy-NN-lectures)** - My full runthrough (with notes) of Karpathy's lectures: neural nets from scratch -> simple autoregressive language models -> GPT. Learning the fundamentals by rebuilding them.
-- **[SoulSync Mood Tracker](https://github.com/Antimatter543/mood-tracker)** - Offline, private mood tracker for Android. 10-point mood scale, activity-correlation stats (walking + nature => increased mood), and plain-language insights. No account, no ads, no analytics.
 
 ---
 
